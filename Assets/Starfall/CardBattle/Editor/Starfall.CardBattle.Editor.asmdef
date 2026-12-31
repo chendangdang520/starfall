@@ -1,0 +1,19 @@
+{
+  "name": "Starfall.CardBattle.Editor",
+  "rootNamespace": "Starfall.CardBattle.Editor",
+  "references": [
+    "Starfall.CardBattle.Core",
+    "Starfall.CardBattle.Unity"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

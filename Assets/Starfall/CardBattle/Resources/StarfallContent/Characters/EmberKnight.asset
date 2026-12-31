@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e6e4216368a7f4e48b95aa3b5cfdbeba, type: 3}
+  m_Name: EmberKnight
+  m_EditorClassIdentifier: 
+  id: ember-hero
+  displayName: 余烬骑士
+  maxHealth: 10
+  maxEnergy: 3
+  skills:
+  - id: ember-jab
+    displayName: 炽焰突刺
+    resourceCost: 1
+    energyGain: 1
+    energyCost: 0
+    effects:
+    - type: 0
+      target: 1
+      amount: 2
+      statusId: 
+      durationRounds: 0
+  - id: ember-strike
+    displayName: 烈焰重击
+    resourceCost: 2
+    energyGain: 1
+    energyCost: 0
+    effects:
+    - type: 0
+      target: 1
+      amount: 3
+      statusId: 
+      durationRounds: 0
+  - id: ember-burst
+    displayName: 余烬爆发
+    resourceCost: 3
+    energyGain: 0
+    energyCost: 3
+    effects:
+    - type: 0
+      target: 1
+      amount: 6
+      statusId: 
+      durationRounds: 0

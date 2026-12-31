@@ -1,0 +1,16 @@
+{
+  "name": "Starfall.CardBattle.Unity",
+  "rootNamespace": "Starfall.CardBattle.Unity",
+  "references": [
+    "Starfall.CardBattle.Core"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

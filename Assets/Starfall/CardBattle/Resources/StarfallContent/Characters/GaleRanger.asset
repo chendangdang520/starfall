@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e6e4216368a7f4e48b95aa3b5cfdbeba, type: 3}
+  m_Name: GaleRanger
+  m_EditorClassIdentifier: 
+  id: gale-hero
+  displayName: 疾风游侠
+  maxHealth: 9
+  maxEnergy: 2
+  skills:
+  - id: gale-jab
+    displayName: 疾风突刺
+    resourceCost: 1
+    energyGain: 1
+    energyCost: 0
+    effects:
+    - type: 0
+      target: 1
+      amount: 2
+      statusId: 
+      durationRounds: 0
+  - id: gale-shot
+    displayName: 疾风射击
+    resourceCost: 2
+    energyGain: 1
+    energyCost: 0
+    effects:
+    - type: 0
+      target: 1
+      amount: 3
+      statusId: 
+      durationRounds: 0
+  - id: gale-tempest
+    displayName: 风暴箭雨
+    resourceCost: 2
+    energyGain: 0
+    energyCost: 2
+    effects:
+    - type: 0
+      target: 3
+      amount: 4
+      statusId: 
+      durationRounds: 0
+    - type: 3
+      target: 3
+      amount: 1
+      statusId: burning
+      durationRounds: 2

@@ -1,0 +1,22 @@
+{
+  "name": "Starfall.CardBattle.Core.Tests",
+  "rootNamespace": "Starfall.CardBattle.Core.Tests",
+  "references": [
+    "Starfall.CardBattle.Core",
+    "Starfall.CardBattle.Unity"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false,
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}

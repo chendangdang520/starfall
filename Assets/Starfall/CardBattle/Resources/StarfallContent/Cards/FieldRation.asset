@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 87b3dfc747ceb9d45b1422f602f511af, type: 3}
+  m_Name: FieldRation
+  m_EditorClassIdentifier: 
+  id: field-ration-card
+  displayName: 战地口粮
+  description: '为指定己方角色恢复 2 点生命
+
+    快速行动'
+  resourceCost: 1
+  isFastAction: 1
+  effects:
+  - type: 1
+    target: 2
+    amount: 2
+    statusId: 
+    durationRounds: 0
